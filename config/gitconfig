@@ -8,7 +8,7 @@
   smudge = git-lfs smudge %f
   required = true
 [commit]
-	gpgsign = true
+  gpgsign = true
 [push]
   default = simple
 [fetch]
@@ -34,4 +34,4 @@
 [include]
   path = ~/.gitconfig_local
 [tag]
-	gpgSign = true
+  gpgSign = true
