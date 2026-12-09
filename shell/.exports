@@ -10,11 +10,14 @@
 # GPG agent:
 PATH="/usr/local/opt/gpg-agent/bin:$PATH"
 
-# Adds `pipx` binary files:
+# pipx:
 PATH="$HOME/.local/bin:$PATH"
 
-# Adds `poetry` binary, should be added to the end:
+# poetry:
 PATH="$HOME/.poetry/bin:$PATH"
+
+# lm-studio
+PATH="$HOME/.lmstudio/bin:$PATH"
 
 
 # === General ===

@@ -1,4 +1,5 @@
-# Get a file from HTTP, HTTPS or FTP server
+tap "streetpea/streetpea"
+# Get a file from an HTTP, HTTPS or FTP server
 brew "curl"
 # GitHub command-line tool
 brew "gh"
@@ -10,15 +11,19 @@ brew "libgcrypt"
 brew "pinentry"
 # GNU Privacy Guard (OpenPGP)
 brew "gnupg"
-# Go programming language
+# Open source programming language to build simple/reliable/efficient software
 brew "go"
 # Library access to GnuPG
 brew "gpgme"
 # Postgres C API library
-brwe "libpq"
+brew "libpq"
+# Sudoless performance monitoring for Apple Silicon processors
+brew "macmon"
 # Mac App Store command-line interface
 brew "mas"
-# Free (GNU) replacement for Pico text editor
+# Deep clean and optimize your Mac
+brew "mole"
+# Free (GNU) replacement for the Pico text editor
 brew "nano"
 # Open-source, cross-platform JavaScript runtime environment
 brew "node"
@@ -32,71 +37,76 @@ brew "poetry"
 brew "rbenv"
 # Powerful, clean, object-oriented scripting language
 brew "ruby"
-# Extremely fast Python package installer and resolver
+# Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
 # Internet file retriever
 brew "wget"
 # UNIX shell (command interpreter)
 brew "zsh"
-
-
 # VPN client
 cask "amneziavpn"
-# Android File Transfer
+# Transfer files from and to an Android smartphone
 cask "android-file-transfer"
-# Tools for building Android applications
-cask "android-studio"
 # Tool to flash OS images to SD cards & USB drives
-cask "balena-etcher"
+cask "balenaetcher"
 # Display management tool
 cask "betterdisplay"
+# Open source desktop password manager with encrypted vault and autofilling
+cask "bitwarden"
 # 3D creation suite
 cask "blender"
-# Secure and reliable decentralised instant messenger
-cask "deltachat"
-# Voice and text chat
+# PlayStation remote play client
+cask "streetpea/streetpea/chiaki-ng", trusted: true
+# Brings the power of Copilot coding agent directly to your terminal
+cask "copilot-cli"
+# Voice and text chat software
 cask "discord"
-# Containerized app platform
+# App to build and share containerised applications and microservices
 cask "docker-desktop"
-# Best programming font
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
-# C# scripting capable version of Godot game engine
+# Native client for GitHub Copilot
+cask "github-copilot-app"
+# 2D and 3D game engine
 cask "godot"
-# Universal web browser
+# Web browser
 cask "google-chrome"
 # Open source API development ecosystem
 cask "hoppscotch"
+# Menu bar application that displays the CPU speed limit due to thermal issues
+cask "hot"
 # Discover, download, and run local LLMs
 cask "lm-studio"
-# Transfer files over local network
+# Open-source cross-platform alternative to AirDrop
 cask "localsend"
 # Clipboard manager
 cask "maccy"
-# Live streaming and screen recording
+# Open-source software for live streaming and screen recording
 cask "obs"
-# BitTorrent client
-cask "qbittorrent"
-# Open source team messenger
-cask "rocket-chat"
+# Desktop client for Navidrome and other Subsonic-compatible servers
+cask "psysonic"
+# Video game digital distribution service
+cask "steam"
 # Messaging app with a focus on speed and security
 cask "telegram"
-# Utility to hide the notch
-cask "topnotch"
 # Open-source code editor
 cask "visual-studio-code"
 # Gecko based web browser
 cask "zen"
+
 mas "Delete Apps", id: 1033808943
 mas "GarageBand", id: 682658836
 mas "iMovie", id: 408981434
-mas "Keynote", id: 409183694
-mas "Numbers", id: 409203825
-mas "Pages", id: 409201541
-mas "Wireguard", id: 1451685025
+mas "Keynote", id: 361285480
+mas "Numbers", id: 361304891
+mas "Pages", id: 361309726
+mas "WireGuard", id: 1451685025
 mas "Xcode", id: 497799835
 
 vscode "editorconfig.editorconfig"
 vscode "golang.go"
+vscode "ms-python.debugpy"
 vscode "ms-python.python"
 vscode "ms-python.vscode-pylance"
+vscode "ms-python.vscode-python-envs"
 vscode "ms-vscode.vscode-typescript-next"
